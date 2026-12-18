@@ -1,4 +1,4 @@
-﻿import os
+import os
 from datetime import datetime, timezone
 from pymongo import MongoClient, DESCENDING
 from dotenv import load_dotenv

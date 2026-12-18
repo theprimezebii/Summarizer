@@ -1,4 +1,4 @@
-﻿import io
+import io
 from datetime import datetime
 from docx import Document
 from docx.shared import Inches, Pt, RGBColor
