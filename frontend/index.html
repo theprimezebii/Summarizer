@@ -851,7 +851,7 @@
       <button type="button" class="icon-btn" aria-label="Open menu" onclick="openSidebar()">
         <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
-      <div class="brand logo-home" onclick="goHome()" title="Go to Home"><span class="brand-mark">D</span>Digest</div>
+      <div class="brand logo-home" onclick="goHome()" title="Go to Home"><span class="brand-mark" style="background:transparent;border:none;padding:0;box-shadow:none;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="32" height="32" style="display:block;border-radius:9px;flex-shrink:0;"><defs><linearGradient id="dBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient><linearGradient id="dAccent" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#dBg)"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="url(#dAccent)" stroke-opacity="0.45" stroke-width="2"/><path d="M46 11l1.8 5.2L53 18l-5.2 1.8L46 25l-1.8-5.2L39 18l5.2-1.8L46 11z" fill="#22d3ee"/><rect x="15" y="21" width="21" height="5.5" rx="2.75" fill="#f8fafc"/><rect x="15" y="31.5" width="34" height="5.5" rx="2.75" fill="url(#dAccent)"/><rect x="15" y="42" width="25" height="5.5" rx="2.75" fill="#94a3b8"/></svg></span>Digest</div>
     </div>
     <button type="button" class="btn" id="mobileThemeBtn" onclick="toggleTheme()">Dark</button>
   </header>
@@ -861,8 +861,8 @@
   <div class="app">
     <aside id="sidebar" class="sidebar">
       <div class="brand-row">
-        <div class="brand">
-          <span class="brand-mark">D</span>
+        <div class="brand logo-home" onclick="goHome()" title="Go to Home">
+          <span class="brand-mark" style="background:transparent;border:none;padding:0;box-shadow:none;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="32" height="32" style="display:block;border-radius:9px;flex-shrink:0;"><defs><linearGradient id="dBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient><linearGradient id="dAccent" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#dBg)"/><rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="url(#dAccent)" stroke-opacity="0.45" stroke-width="2"/><path d="M46 11l1.8 5.2L53 18l-5.2 1.8L46 25l-1.8-5.2L39 18l5.2-1.8L46 11z" fill="#22d3ee"/><rect x="15" y="21" width="21" height="5.5" rx="2.75" fill="#f8fafc"/><rect x="15" y="31.5" width="34" height="5.5" rx="2.75" fill="url(#dAccent)"/><rect x="15" y="42" width="25" height="5.5" rx="2.75" fill="#94a3b8"/></svg></span>
           <div>Digest<div class="brand-sub">Notes Workspace</div></div>
         </div>
         <button type="button" class="icon-btn drawer-close" aria-label="Close menu" onclick="closeSidebar()">
