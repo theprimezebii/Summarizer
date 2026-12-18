@@ -1,0 +1,197 @@
+{
+  "https://youtu.be/4FeC_pi9BJs": {
+    "success": true,
+    "thumbnail": "https://i.ytimg.com/vi_webp/4FeC_pi9BJs/maxresdefault.webp",
+    "author": "The Social Dork | Cyber Security",
+    "duration_seconds": 605,
+    "cached": false,
+    "data": {
+      "title": "Give Me 10 Minutes, I'll Give You The Best Cyber Roadmap For 2027",
+      "platform": "Youtube",
+      "source_type": "Video",
+      "summary": "This video provides a step-by-step career roadmap for breaking into cybersecurity as a Security Operations Center (SOC) Analyst by 2027. It outlines foundational IT requirements, beginner certifications like TryHackMe and CompTIA Security+, hands-on home lab projects, and resume-building strategies. Additionally, it addresses the impact of automation and artificial intelligence on modern SOC roles.",
+      "key_points": [
+        "Master IT foundations in networking, operating systems (Windows and Linux), and databases before studying cybersecurity.",
+        "Pursue beginner-friendly certifications such as TryHackMe's Sec1 and CompTIA Security Plus.",
+        "Complete the TryHackMe Security Analyst Level 1 (SAL1) certification for hands-on SOC training.",
+        "Build practical home labs including a Wazuh SIEM lab, firewalls, and AI-assisted logging tools.",
+        "Leverage AI tools, automation, and a clean portfolio to stand out to recruiters and bypass automated resume filters."
+      ],
+      "links_and_resources": [
+        {
+          "url": "https://tryhackme.com/aocday15",
+          "category": "Resource",
+          "context": "TryHackMe Advent of Cyber with a 30% discount code (DAY15)."
+        },
+        {
+          "url": "https://links.zerotomastery.io/comptiasecurity-socialdork-oct2025",
+          "category": "Resource",
+          "context": "Zero to Mastery CompTIA Security course."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KiEptGbnEBc&list=PLG49S3nxzAnl4QDVqK-hOnoqcSKEIDDuv",
+          "category": "Resource",
+          "context": "Professor Messer's Network Plus playlist on YouTube."
+        },
+        {
+          "url": "https://www.udemy.com/course/comptia-security-sy0-701-practice-exams/?couponCode=KEEPLEARNING",
+          "category": "Resource",
+          "context": "Jason Dion practice tests for CompTIA Security."
+        },
+        {
+          "url": "https://www.comptia.org/en-au/certifications/security/v8/",
+          "category": "Resource",
+          "context": "Official CompTIA Security Plus exam objectives."
+        },
+        {
+          "url": "https://www.youtube.com/@cyberkraft1",
+          "category": "Resource",
+          "context": "Cyberkraft YouTube channel for PBQ preparation."
+        },
+        {
+          "url": "https://brilliant.org/TheSocialDork/",
+          "category": "Tool",
+          "context": "Python programming course on Brilliant with a 20% discount."
+        },
+        {
+          "url": "https://youtu.be/OqQLKnHtWy0?si=FosH8tUgdq9gVB83",
+          "category": "Resource",
+          "context": "Home SOC lab tutorial video."
+        },
+        {
+          "url": "https://youtu.be/QT81wcuoRFY",
+          "category": "Resource",
+          "context": "Build your WAZUH SIEM Lab video tutorial."
+        },
+        {
+          "url": "https://youtu.be/N0dEC1nuWCQ",
+          "category": "Resource",
+          "context": "Build your web application firewall video tutorial."
+        },
+        {
+          "url": "https://youtu.be/-yRvfbElT7M",
+          "category": "Resource",
+          "context": "Build your PFSENSE firewall video tutorial."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+          "category": "Resource",
+          "context": "Free Code Camp full beginner database course on YouTube."
+        },
+        {
+          "url": "https://drive.google.com/file/d/1n1OwNhlVmENGMKr-Vyuaaj5WyYqwFPxW/view?usp=sharing",
+          "category": "Resource",
+          "context": "Free resume template download link."
+        },
+        {
+          "url": "https://drive.google.com/file/d/1yEXpOg_9Pi1GWX3aJRJzh9otbxAiMGNG/view?usp=share_link",
+          "category": "Resource",
+          "context": "Free cyber portfolio prompt template link."
+        },
+        {
+          "url": "https://youtu.be/-0MzJgb-17s",
+          "category": "Resource",
+          "context": "Get a Cyber job using an AI workflow video tutorial."
+        },
+        {
+          "url": "https://youtu.be/uz1FC3Djl78",
+          "category": "Resource",
+          "context": "How to pass CompTIA Security Plus video tutorial."
+        }
+      ],
+      "categories": [
+        {
+          "category_name": "IT Foundations",
+          "items": [
+            "Networking fundamentals (covered via Jeremy IT CCNA or Professor Messer Network Plus).",
+            "Operating systems knowledge focusing on Windows and Linux (CLI, users, permissions, file structures).",
+            "Databases and backend application data storage (covered via Free Code Camp)."
+          ]
+        },
+        {
+          "category_name": "Certifications",
+          "items": [
+            "TryHackMe Sec1 certification for beginner security principles.",
+            "CompTIA Security Plus for recruiter-friendly credentialing.",
+            "TryHackMe Security Analyst Level 1 (SAL1) for specialized hands-on SOC training."
+          ]
+        },
+        {
+          "category_name": "Home Labs & Projects",
+          "items": [
+            "Build a Web Application Firewall (WAF) and Network Firewall (PFSENSE).",
+            "Deploy a home SOC system using open-source WAZUH SIEM, Grafana, and an AI logging assistant.",
+            "Build an Azure cloud SOC lab utilizing Microsoft Sentinel and Log Analytics Workspaces."
+          ]
+        },
+        {
+          "category_name": "Career & Resume Advice",
+          "items": [
+            "Keep resumes simple, clean, and concise using provided templates.",
+            "Build a dedicated cybersecurity portfolio using AI prompts to list completed projects.",
+            "Learn Python automation basics to handle repetitive tasks and integrate AI into security workflows."
+          ]
+        }
+      ]
+    }
+  },
+  "https://www.facebook.com/share/r/1EbjsGQjxh/": {
+    "success": true,
+    "thumbnail": "https://scontent.fisb31-1.fna.fbcdn.net/v/t51.71878-10/864541739_2688450701612869_7184104843221052328_n.jpg?stp=dst-jpg_tt6&cstp=mx640x1136&ctp=s960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=50ce42&_nc_ohc=9umakr-GxOQQ7kNvwEyBo5q&_nc_oc=AdoCpv_2JewBjAmRiVj8iIK9PH1X0G1hcYDaEf_WGZA1rY071Qlo5bk2c-TTzR3q_mI&_nc_zt=23&_nc_ht=scontent.fisb31-1.fna&_nc_gid=3fmqm6aUUrHab714h20bhg&_nc_ss=70389&oh=00_AQVcWKK0QytijHyitgEpvy2etsavR-XFMcA92go7qXSHug&oe=6B2B35EB",
+    "author": "Arvajcodes",
+    "duration_seconds": 8.233,
+    "cached": false,
+    "data": {
+      "title": "63 comments | Comment “Network” and I’ll send you all the resources! If you’re learning networking and cybersecurity, these 3 tutorials are a great place to start.",
+      "platform": "Facebook",
+      "source_type": "Social Media Post",
+      "summary": "This social media post offers a curated list of tutorials designed to help beginners start their journey in networking and cybersecurity. By commenting \"Network,\" users can receive direct access to resources covering fundamentals, traffic analysis, and web security testing.",
+      "key_points": [
+        "Focuses on a structured path: networking basics, traffic analysis, and web security testing.",
+        "Promotes Professor Messer's course for networking fundamentals.",
+        "Highlights specific training for Wireshark and Burp Suite.",
+        "Encourages engagement to receive direct access to resources."
+      ],
+      "links_and_resources": [
+        {
+          "url": "https://www.facebook.com/share/r/1EbjsGQjxh/",
+          "category": "Social",
+          "context": "Original source URL of the social media post."
+        },
+        {
+          "url": "https://www.professormesser.com/",
+          "category": "Resource",
+          "context": "Provider of the Networking course mentioned in the post."
+        },
+        {
+          "url": "https://www.wireshark.org/",
+          "category": "Tool",
+          "context": "Primary tool for network traffic analysis."
+        },
+        {
+          "url": "https://portswigger.net/burp",
+          "category": "Tool",
+          "context": "Primary tool for web application security testing."
+        }
+      ],
+      "categories": [
+        {
+          "category_name": "Learning Resources",
+          "items": [
+            "Professor Messer’s Complete Course for networking fundamentals.",
+            "Mastering Wireshark in 1 Hour guide.",
+            "Complete Burp Suite in 1 Hour guide."
+          ]
+        },
+        {
+          "category_name": "Core Skills",
+          "items": [
+            "Networking basics",
+            "Network packet analysis",
+            "Web application security testing"
+          ]
+        }
+      ]
+    }
+  }
+}
