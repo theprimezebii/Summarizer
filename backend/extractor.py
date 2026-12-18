@@ -6,6 +6,8 @@ from bs4 import BeautifulSoup
 import yt_dlp
 
 DOWNLOAD_DIR = os.path.join(os.path.dirname(__file__), "downloads")
+if os.environ.get("VERCEL"):
+    DOWNLOAD_DIR = "/tmp/downloads"
 os.makedirs(DOWNLOAD_DIR, exist_ok=True)
 
 URL_REGEX = re.compile(r'https?://[^\s<>"\')]+')

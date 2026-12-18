@@ -22,7 +22,7 @@ app.add_middleware(
 
 ROOT_DIR = os.path.dirname(os.path.dirname(__file__))
 FRONTEND_FILE = os.path.join(ROOT_DIR, "frontend", "index.html")
-CACHE_FILE = os.path.join(os.path.dirname(__file__), "cache.json")
+CACHE_FILE = "/tmp/cache.json" if os.environ.get("VERCEL") else os.path.join(os.path.dirname(__file__), "cache.json")
 
 
 def load_cache() -> dict:
